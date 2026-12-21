@@ -1,27 +1,39 @@
 # Hi, I'm Harsh Khandelwal 👋
 
-NIT Raipur'28 | Backend Systems | Databases | Competitive Programming | GenerativeAI
+**MCA @ NIT Raipur '28** | Backend Development | GenAI | Competitive Programming
+
+I enjoy building backend systems, exploring LLM-powered applications, and solving problems through competitive programming.
+
+### Tech Stack
+
+- **Languages:** C++, C, Java, Python, JavaScript, SQL
+- **AI & Retrieval:** RAG Pipelines, LangChain (LCEL), LangGraph, Hugging Face, BGE Embeddings, FAISS
+- **Frameworks & Web:** FastAPI, React, Streamlit, REST APIs
+- **Databases:** PostgreSQL, MySQL, SQLite, MongoDB
+- **Developer Tools:** Git, GitHub, Docker, Linux/CLI, Postman, Swagger, VS Code, Claude Code, Antigravity, OpenCode
+
+### Projects
+
+**[NEXUS – Agent Orchestrator](https://github.com/harsh007-github/NEXUS)**
+
+- Multi-agent research pipeline that breaks down questions into search, summarization, and fact-checking tasks.
+- Focused on agent orchestration, LLM integration, and reliable research workflows.
+
+**[RouteWise](https://github.com/harsh007-github/Routes-AI)**
+
+- Travel planning and comparison application covering train and flight options.
+- Built with FastAPI, MongoDB, and external travel data APIs.
+
+### Competitive Programming
+
+- **LeetCode:** [HarshXP](https://leetcode.com/u/HarshXP/)
+- 700+ problems solved
+- Max rating: 1797
+
+### Connect
+
+- **LinkedIn:** [harshkhandelwal18](https://www.linkedin.com/in/harshkhandelwal18/)
 
 ---
 
-### 💻 Tech Stack
-- **Languages:** C, C++, Java, Python, JavaScript
-- **Backend & Web:** FastAPI, Node.js, React, Streamlit
-- **AI / GenAI:** LangChain, LangGraph, RAG, Vector Databases (FAISS), LLM Integration
-- **Tools & Databases:** Docker, PostgreSQL, MySQL, MongoDB, Git/Github
-
-### 🚀 Featured Projects
-- **DevPulse:** AI-powered pull request review platform (Java, Spring Boot, Redis, LLMs)
-- **VidQuery-RAG:** End-to-end video transcript Q&A pipeline (FAISS, Llama 3.1, Streamlit)
-- **Dockermaster Lab:** Microservice-based task manager with Docker Compose orchestration
-
-### 📊 Stats
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=harsh007-github&theme=highcontrast)](https://git.io/streak-stats)
-
-</div>
-
-### 📬 Connect
-- **LinkedIn:** [harshkhandelwal18](https://www.linkedin.com/in/harshkhandelwal18/)
-- **LeetCode:** [HarshXP](https://leetcode.com/u/HarshXP/)
+*Always learning, building, and trying to solve something interesting.*
